@@ -2,8 +2,13 @@ For everyone
 * [[Home|Goal]]
 * [[General]]
 * [[CSS]]
+* Go
+* Java
 * [[Javascript]]
+* MySQL
 * [[PHP]]
-* Puppet Manifests
+* PostgreSQL
+* Puppet Manifest (.pp)
+* Python
 * Ruby
 
