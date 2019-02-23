@@ -2,8 +2,7 @@ _Granite currently is not meant to enforce CSS coding style._
 
 _After proper consideration of the options available, we will arrive at a standard. The document bellow describes some ideas we have gathered from elsewhere, and will likely change._
 
-
-##Choosing a linter
+## Choosing a linter
 We have not yet chosen a CSS linting tool. Key considerations should be the amount of existing rules we can leverage for the linter, and if it can automatically fix violations. 
 * PHP Code Sniffer can be used on CSS files, and has a small amount of existing sniffs from Squiz.
 
