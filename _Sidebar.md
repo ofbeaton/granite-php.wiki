@@ -1,9 +1,9 @@
 For everyone
-* [Goal]()
-* [General]()
-* [CSS]()
-* [Javascript]()
-* [PHP]()
+* [[Home|Goal]]
+* [[General]]
+* [[CSS]]
+* [[Javascript]]
+* [[[PHP]]
 * Puppet Manifests
 * Ruby
 
