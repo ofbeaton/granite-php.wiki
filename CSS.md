@@ -3,7 +3,7 @@ _Granite currently is not meant to enforce CSS coding style._
 _After proper consideration of the options available, we will arrive at a standard. The document bellow describes some ideas we have gathered from elsewhere, and will likely change._
 
 ## Choosing a linter
-We have not yet chosen a CSS linting tool. Key considerations should be:
+We have yet to chose a CSS linting tool. Key considerations should be:
 * the amount of existing community rules we can leverage.
 * the amount of rule violations that can be automatically fixed.
 * IDE integrations with popular choices (VS Code, Eclipse, JetBrains)
