@@ -12,6 +12,7 @@ You should put all `z-index` rules in `z-index.css`, and keep them sorted. The g
 
 ### Color Variables
 _(ed: could we perhaps leverage this using variables in LESS?)_
+
 Phabricator's preprocessor provides some standard color variables. You can reference these with `{$color}`. For example:
 ```css
 span.critical {
@@ -44,6 +45,7 @@ The former will activate when users look at the printable versions of pages, by 
 
 ### Device Rules
 _(ed: this section describes predefined classes used in phabricator, we may be able to leverage these by using the same conventions)_
+
 Phabricator's environment defines several device classes which can be used to adjust behavior responsively. In particular:
 ```css
 .device-phone {
@@ -66,4 +68,5 @@ Since many rules are specific to handheld devices, the `.device` class selects e
 ```
 ### Image Inlining
 _(ed: both Phabricator and MediaWiki have a preprocessor that does this. We should look into doing the same)_
+
 Phabricator's CSS preprocessor automatically inlines images which are less than 32KB using `data:` URIs. This is primarily useful for gradients or textures which are small and difficult to sprite.
