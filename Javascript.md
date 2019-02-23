@@ -120,4 +120,5 @@ By convention, methods names which start with a leading underscore are considere
 The upshot here is:
 * name internal methods which shouldn't be called outside of a file's scope with a leading underscore; and
 * **never** call an internal method from another file.
+
 If you treat them as though they were "private", you won't run into problems.
