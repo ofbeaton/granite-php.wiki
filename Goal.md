@@ -8,4 +8,4 @@ We recognise that legacy code exists, and not everyone can move to new language 
 
 We like have been heavily inspired by:
 * The PSR coding standards ([PSR-1](https://www.php-fig.org/psr/psr-1/), [PSR-2](https://www.php-fig.org/psr/psr-2/), [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md))
-* Facebook's coding standard as [documented and tweaked by Phabricator](https://secure.phabricator.com/book/phabcontrib/)
+* Facebook's coding standard as [documented and modified by Phabricator](https://secure.phabricator.com/book/phabcontrib/)
