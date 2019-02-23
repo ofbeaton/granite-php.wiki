@@ -8,24 +8,28 @@ This is a near verbatim copy of the [same document](https://secure.phabricator.c
 This document describes technical and style guidelines for writing CSS when applying Granite.
 
 ### Z-Indexes
-You should put all z-index rules in z-index.css, and keep them sorted. The goal is to make indexes relatively manageable and reduce the escalation of the Great Z-Index War where all indexes grow without bound in an endless arms race.
+You should put all `z-index` rules in `z-index.css`, and keep them sorted. The goal is to make indexes relatively manageable and reduce the escalation of the Great Z-Index War where all indexes grow without bound in an endless arms race.
 
 ### Color Variables
-Phabricator's preprocessor provides some standard color variables. You can reference these with {$color}. For example:
-
+_(ed: could we perhaps leverage this using variables in LESS?)_
+Phabricator's preprocessor provides some standard color variables. You can reference these with `{$color}`. For example:
+```css
 span.critical {
   color: {$red};
 }
+```
 You can find a list of all available colors in the UIExamples application.
 
 ### Printable Rules
-If you preface a rule with !print, it will be transformed into a print rule and activated when the user is printing the page or viewing a printable version of the page:
-
+_(ed: this seems to be a preprocessor rule for phabricator only, we may not be able to leverage it)_
+If you preface a rule with `!print`, it will be transformed into a print rule and activated when the user is printing the page or viewing a printable version of the page:
+```css
 !print div.menu {
   display: none;
 }
+```
 Specifically, this directive causes two copies of the rule to be written out. The output will look something like this:
-
+```css
 .printable div.menu {
   display: none;
 }
@@ -35,11 +39,13 @@ Specifically, this directive causes two copies of the rule to be written out. Th
     display: none;
   }
 }
-The former will activate when users look at the printable versions of pages, by adding __print__ to the URI. The latter will be activated in print contexts by the media query.
+```
+The former will activate when users look at the printable versions of pages, by adding `__print__` to the URI. The latter will be activated in print contexts by the media query.
 
 ### Device Rules
+_(ed: this section describes predefined classes used in phabricator, we may be able to leverage these by using the same conventions)_
 Phabricator's environment defines several device classes which can be used to adjust behavior responsively. In particular:
-
+```css
 .device-phone {
   /* Smallest breakpoint, usually for phones. */
 }
@@ -51,10 +57,13 @@ Phabricator's environment defines several device classes which can be used to ad
 .device-desktop {
   /* Largest breakpoint, usually for desktops. */
 }
-Since many rules are specific to handheld devices, the .device class selects either tablets or phones:
-
+```
+Since many rules are specific to handheld devices, the `.device` class selects either tablets or phones:
+```css
 .device {
   /* Phone or tablet (not desktop). */
 }
+```
 ### Image Inlining
-Phabricator's CSS preprocessor automatically inlines images which are less than 32KB using data: URIs. This is primarily useful for gradients or textures which are small and difficult to sprite.
+_(ed: both Phabricator and MediaWiki have a preprocessor that does this. We should look into doing the same)_
+Phabricator's CSS preprocessor automatically inlines images which are less than 32KB using `data:` URIs. This is primarily useful for gradients or textures which are small and difficult to sprite.
