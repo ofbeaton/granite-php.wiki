@@ -1,5 +1,6 @@
 ### Overview
-This is a verbatim copy of the [same document](https://secure.phabricator.com/book/phabcontrib/article/general_coding_standards/) from Phabricator. This document contains practices and guidelines which apply across languages. Contributors should follow these guidelines. These guidelines are not hard-and-fast but should be followed unless there is a compelling reason to deviate from them.
+This is a near verbatim copy of the [same document](https://secure.phabricator.com/book/phabcontrib/article/general_coding_standards/) from Phabricator. 
+This document contains practices and guidelines which apply across languages. Contributors should follow these guidelines. These guidelines are not hard-and-fast but should be followed unless there is a compelling reason to deviate from them.
 
 ### Code Complexity
 * Prefer to write simple code which is easy to understand. The simplest code is not necessarily the smallest, and some changes which make code larger (such as decomposing complex expressions and choosing more descriptive names) may also make it simpler. Be willing to make size tradeoffs in favor of simplicity.
