@@ -10,6 +10,7 @@ We have yet to chose a JS linting tool. Key considerations should be:
 
 Some known options include: 
 * [ESLint](https://github.com/eslint/eslint), active as of feb 2019
+* [JSHint](https://github.com/jshint/jshint), used by Squizz, active as of feb 2019
 * [Douglas Crockford's JSLint](https://github.com/douglascrockford/JSLint), active as of feb 2019
 * [Typescript's TSLint](https://github.com/palantir/tslint), [migrating to ESLint](https://medium.com/palantir/tslint-in-2019-1a144c2317a9) as of feb 2019
 * [PHP Code Sniffer](https://github.com/squizlabs/PHP_CodeSniffer) can be used on JS files, small amount of existing sniffs from Squiz.
