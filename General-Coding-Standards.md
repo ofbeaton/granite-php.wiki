@@ -64,6 +64,7 @@ $this->checkSpelling();   //  Correct spelling and grammar.
 ### Error Handling
 * Strongly prefer to detect errors.
 * Strongly prefer to fail fast and loudly. The maximum cost of script termination is known, bounded, and fairly small. The maximum cost of continuing script execution when errors have occurred is unknown and unbounded. This also makes APIs much easier to use and problems far easier to debug.
+
 When you ignore errors, defer error handling, or degrade the severity of errors by treating them as warnings and then dismissing them, you risk dangerous behavior which may be difficult to troubleshoot:
 ```php
 exec('echo '.$data.' > file.bak');                //  Bad!
