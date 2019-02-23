@@ -2,7 +2,7 @@ _Granite currently is not meant to enforce CSS coding style._
 
 _After proper consideration of the options available, we will arrive at a standard. The document bellow describes some ideas we have gathered from elsewhere, and will likely change._
 
-### Ideas from Phabricator &ndash; Overview
+## Ideas from Phabricator &ndash; Overview
 This is a near verbatim copy of the [same document](https://secure.phabricator.com/book/phabcontrib/article/css_coding_standards/) from Phabricator. 
 
 This document describes technical and style guidelines for writing CSS when applying Granite.
@@ -70,3 +70,26 @@ Since many rules are specific to handheld devices, the `.device` class selects e
 _(ed: both Phabricator and MediaWiki have a preprocessor that does this. We should look into doing the same)_
 
 Phabricator's CSS preprocessor automatically inlines images which are less than 32KB using `data:` URIs. This is primarily useful for gradients or textures which are small and difficult to sprite.
+
+## Ideas from PHP Code Sniffer
+Some CSS rules exist that we could enforce. The following are currently in our standard but are not meant to be enforced at this time as we do not know which CSS lint tool we will use.
+```xml
+    <rule ref="Squiz.CSS.ClassDefinitionClosingBraceSpace" />
+    <rule ref="Squiz.CSS.ClassDefinitionNameSpacing" />
+    <rule ref="Squiz.CSS.ClassDefinitionOpeningBraceSpace" />
+    <rule ref="Squiz.CSS.ColonSpacing" />
+    <rule ref="Squiz.CSS.ColourDefinition" />
+    <rule ref="Squiz.CSS.DisallowMultipleStyleDefinitions" />
+    <rule ref="Squiz.CSS.DuplicateClassDefinition" />
+    <rule ref="Squiz.CSS.DuplicateStyleDefinition" />
+    <rule ref="Squiz.CSS.EmptyClassDefinition" />
+    <rule ref="Squiz.CSS.EmptyStyleDefinition" />
+    <rule ref="Squiz.CSS.ForbiddenStyles" />
+    <rule ref="Squiz.CSS.Indentation" />
+    <rule ref="Squiz.CSS.LowercaseStyleDefinition" />
+    <rule ref="Squiz.CSS.MissingColon" />
+    <rule ref="Squiz.CSS.NamedColours" />
+    <rule ref="Squiz.CSS.Opacity" />
+    <rule ref="Squiz.CSS.SemicolonSpacing" />
+    <rule ref="Squiz.CSS.ShorthandSize" />
+```
