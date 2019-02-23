@@ -3,7 +3,7 @@ For everyone
 * [[General]]
 * [[CSS]]
 * [[Javascript]]
-* [[[PHP]]
+* [[PHP]]
 * Puppet Manifests
 * Ruby
 
