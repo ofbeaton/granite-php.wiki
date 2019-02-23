@@ -1,5 +1,5 @@
 ### Goal
-GraniteLite's goal is to create consistency in coding style through linting. Granite extends that to a minimal set of JavaDoc-style comments.
+_GraniteLite_'s goal is to create consistency in coding style through linting. _Granite_ extends that to a minimal set of JavaDoc-style comments.
 
 Code styles that require diligence and thought are encouraged through a code review report level that is not meant to be automatically enforced. 
 
