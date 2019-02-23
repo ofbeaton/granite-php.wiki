@@ -13,7 +13,7 @@ Other tools under consideration are:
 * [PHP CS Fixer](https://github.com/FriendsOfPHP/PHP-CS-Fixer), auto fixer only, can conflict with PHP Code Sniffer
 * [GrumPHP](https://github.com/phpro/grumphp), local tool runner on commit
 
-### Standards
+## Standards
 Standard we are compatible with and have been heavily inspired by:
 * [PSR-1](https://www.php-fig.org/psr/psr-1/) enforcement as maintained by the PHP Code Sniffer project.
 * [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md) enforcement as maintained by the PHP Code Sniffer project.
