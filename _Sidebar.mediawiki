@@ -1,5 +1,5 @@
 For everyone
-* [[Home|Goal]]
+* [[Home|Introduction]]
 * [[General]]
 * [[CSS]]
 * Go
