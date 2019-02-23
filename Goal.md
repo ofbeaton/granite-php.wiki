@@ -9,7 +9,7 @@ We recognise that legacy code exists, and not everyone project can move to new l
 Standard we are compatible with and have been heavily inspired by:
 * [PSR-1](https://www.php-fig.org/psr/psr-1/) enforcement as maintained by the PHP Code Sniffer project.
 * [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md) enforcement as maintained by the PHP Code Sniffer project.
-* * We do not enforce operator spacing on the concatenation operator.
+  * We do not enforce operator spacing on the concatenation operator.
 * [Phabricator/Facebook's coding standard](https://secure.phabricator.com/book/phabcontrib/)
 
 In the past we also enforced [PSR-2](https://www.php-fig.org/psr/psr-2/) but have replaced it with [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md).
