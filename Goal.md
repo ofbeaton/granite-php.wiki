@@ -2,7 +2,7 @@ GraniteLite's goal is to create consistency in coding style through linting. Gra
 
 Code styles that require diligence and thought are encouraged through a code review report level that is not meant to be automatically enforced. 
 
-Sometimes thoughtfulness would render a rule superfluous (e.g. well crafted method size and names), we opt to be more verbose as otherwise we can't enforce consistency. Given the choice of linted consistency that is a bit uglier, and hand crafted elegance, we choose linted consistency every time. 
+Sometimes thoughtfulness would render a rule superfluous (e.g. well crafted method size and names vs JavaDoc), we opt to be more verbose as otherwise we can't enforce consistency. Given the choice of linted consistency that is a bit uglier, and hand crafted elegance, we choose linted consistency every time. 
 
 We recognise that legacy code exists, and not everyone can move to new language constructs as quickly as others. We aim to gracefully downgrade rules through language version specifications.
 
