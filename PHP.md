@@ -18,6 +18,8 @@ Other tools under consideration are:
 * [Granite PHPDoc rules](https://github.com/ofbeaton/granite/blob/master/Granite/ruleset.xml)
 
 ## Ideas from Phabricator &ndash; Overview
+_(ed: We are currently evaluating the rules bellow, and deciding if we want to integrate any into Granite)_
+
 This is a near verbatim copy of the [same document](https://secure.phabricator.com/book/phabcontrib/article/php_coding_standards/) from Phabricator. 
 
 This document outlines technical and style guidelines which are followed in libphutil. Contributors should also follow these guidelines. Many of these guidelines are automatically enforced by lint.
