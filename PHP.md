@@ -13,6 +13,15 @@ Other tools under consideration are:
 * [PHP CS Fixer](https://github.com/FriendsOfPHP/PHP-CS-Fixer), auto fixer only, can conflict with PHP Code Sniffer
 * [GrumPHP](https://github.com/phpro/grumphp), local tool runner on commit
 
+### Standards
+Standard we are compatible with and have been heavily inspired by:
+* [PSR-1](https://www.php-fig.org/psr/psr-1/) enforcement as maintained by the PHP Code Sniffer project.
+* [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md) enforcement as maintained by the PHP Code Sniffer project.
+  * We differ on concatenation operator spacing. We enforce no spaces.
+* [Phabricator/Facebook's coding standard](https://secure.phabricator.com/book/phabcontrib/)
+
+In the past we also enforced [PSR-2](https://www.php-fig.org/psr/psr-2/) but have replaced it with [PSR-12](https://github.com/php-fig/fig-standards/blob/master/proposed/extended-coding-style-guide.md).
+
 ## PHP Code Sniffer
 * [GraniteLite rules](https://github.com/ofbeaton/granite-lite/blob/master/GraniteLite/ruleset.xml)
 * [Granite PHPDoc rules](https://github.com/ofbeaton/granite/blob/master/Granite/ruleset.xml)
