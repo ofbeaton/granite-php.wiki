@@ -14,7 +14,7 @@ Some known options include:
 * [CSS Lint](https://github.com/CSSLint/csslint), last release dec 2016
 
 ## Ideas from PHP Code Sniffer
-Some CSS rules exist that we could enforce. The following are currently in our standard but are not meant to be enforced at this time as we do not know which CSS lint tool we will use.
+Some CSS rules exist that we could enforce. Individual php sniffs usually specify if they can be run against CSS files as well as PHP files. The following exclusive CSS rules are also currently in our standard but are not meant to be enforced at this time as we do not know which CSS lint tool we will use.
 ```xml
     <rule ref="Squiz.CSS.ClassDefinitionClosingBraceSpace" />
     <rule ref="Squiz.CSS.ClassDefinitionNameSpacing" />
